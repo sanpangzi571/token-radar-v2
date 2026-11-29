@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch Radar — pre-token protocols ranked by expected airdrop value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div>
+      <h1>Launch Radar</h1>
+      <p class="tag">Pre-token protocols ranked by expected airdrop value — every figure from the snapshot, every plan priced.</p>
+    </div>
+    <div class="mast-meta" id="mast-meta"></div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <a href="#/" data-view="board">Board</a>
+    <a href="#/watch" data-view="watch">Watchlist</a>
+    <a href="#/live" data-view="live">Already tokenised</a>
+    <a href="#/method" data-view="method">Method &amp; calibration</a>
+  </nav>
+</header>
+<main id="app" aria-busy="true"></main>
+<footer class="foot">
+  <p>Implied values are this model's estimates, computed from the sealed snapshot alone; they are not
+  predictions that a token will be issued. Farm costs are stated assumptions by chain tier, printed in the method view.
+  Data: DefiLlama protocol snapshot, frozen at the date shown above.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
